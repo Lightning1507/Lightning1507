@@ -2,25 +2,15 @@
   "username": "Lightning1507",
   "scope": "public repositories only",
   "period_start": "2026-01-01T00:00:00Z",
-  "period_end": "2026-11-30T11:33:45Z",
-  "updated_at": "2026-11-30T11:33:45Z",
+  "period_end": "2026-12-01T19:14:32Z",
+  "updated_at": "2026-12-01T19:14:32Z",
   "metrics": {
-    "commits": 371,
-    "pull_requests": 147,
+    "commits": 374,
+    "pull_requests": 150,
     "issues": 3,
-    "reviewed_prs": 123
+    "reviewed_prs": 127
   },
   "months": [
-    {
-      "start": "2026-06-01T00:00:00Z",
-      "end": "2026-06-30T23:59:59Z",
-      "metrics": {
-        "commits": 93,
-        "pull_requests": 34,
-        "reviewed_prs": 15
-      },
-      "partial": false
-    },
     {
       "start": "2026-07-01T00:00:00Z",
       "end": "2026-07-31T23:59:59Z",
@@ -63,18 +53,28 @@
     },
     {
       "start": "2026-11-01T00:00:00Z",
-      "end": "2026-11-30T11:33:45Z",
+      "end": "2026-11-30T23:59:59Z",
       "metrics": {
-        "commits": 52,
-        "pull_requests": 33,
-        "reviewed_prs": 63
+        "commits": 54,
+        "pull_requests": 35,
+        "reviewed_prs": 64
+      },
+      "partial": false
+    },
+    {
+      "start": "2026-12-01T00:00:00Z",
+      "end": "2026-12-01T19:14:32Z",
+      "metrics": {
+        "commits": 1,
+        "pull_requests": 1,
+        "reviewed_prs": 3
       },
       "partial": true
     }
   ],
   "extras": {
     "public_repositories": 13,
-    "opened_pull_requests": 147,
-    "merged_pull_requests": 118
+    "opened_pull_requests": 150,
+    "merged_pull_requests": 122
   }
 }
