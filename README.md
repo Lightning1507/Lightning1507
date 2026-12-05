@@ -52,10 +52,10 @@ Alongside building apps, I enjoy competitive programming and exploring data stru
 
 <!-- activity:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-mobile-9182e22a33a9.svg" />
-  <source media="(max-width: 600px)" srcset="assets/activity-light-mobile-4ccf0cd0cbaf.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-cfa88c4377c5.svg" />
-  <img src="assets/activity-light-3fbfe0aaf798.svg" alt="GitHub activity: annual totals and six monthly columns stacked by commits, opened PRs and reviewed PRs. Current month is in progress. Expand Activity details below for all numbers." width="100%" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-mobile-079cc09f03df.svg" />
+  <source media="(max-width: 600px)" srcset="assets/activity-light-mobile-6ce98a113218.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-fab65fa3c7fc.svg" />
+  <img src="assets/activity-light-2770dbd07e83.svg" alt="GitHub activity: annual totals and six monthly columns stacked by commits, opened PRs and reviewed PRs. Current month is in progress. Expand Activity details below for all numbers." width="100%" />
 </picture>
 
 <details>
@@ -65,7 +65,7 @@ Alongside building apps, I enjoy competitive programming and exploring data stru
 
 | Commits | PRs | Reviewed PRs | Issues |
 | :---: | :---: | :---: | :---: |
-| **377** | **152** | **131** | **3** |
+| **377** | **152** | **133** | **3** |
 
 | Month (UTC) | Commits | PRs | Reviewed PRs |
 | :--- | ---: | ---: | ---: |
@@ -74,11 +74,11 @@ Alongside building apps, I enjoy competitive programming and exploring data stru
 | 2026-09 | 2 | 0 | 0 |
 | 2026-10 | 6 | 2 | 6 |
 | 2026-11 | 54 | 35 | 64 |
-| 2026-12 (in progress) | 4 | 3 | 7 |
+| 2026-12 (in progress) | 4 | 3 | 9 |
 
 </details>
 
-<sub>2026 · Public repositories · Updated 4 Dec, 03:10 UTC · [About these counts](docs/activity.md) · [Data](data/activity.json)</sub>
+<sub>2026 · Public repositories · Updated 5 Dec, 10:40 UTC · [About these counts](docs/activity.md) · [Data](data/activity.json)</sub>
 <!-- activity:end -->
 
 [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ALightning1507+is%3Apublic) · [Reviews](https://github.com/pulls?q=is%3Apr+reviewed-by%3ALightning1507+-author%3ALightning1507+is%3Apublic) · [Repositories](https://github.com/Lightning1507?tab=repositories)
