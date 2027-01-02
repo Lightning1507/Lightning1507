@@ -52,10 +52,10 @@ Alongside building apps, I enjoy competitive programming and exploring data stru
 
 <!-- activity:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-mobile-7c4269468d3e.svg" />
-  <source media="(max-width: 600px)" srcset="assets/activity-light-mobile-59211523d636.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-35f1e9f313b1.svg" />
-  <img src="assets/activity-light-279d8e1294b8.svg" alt="GitHub activity: annual totals and six monthly columns stacked by commits, opened PRs and reviewed PRs. Current month is in progress. Expand Activity details below for all numbers." width="100%" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-dark-mobile-ca6cc045f534.svg" />
+  <source media="(max-width: 600px)" srcset="assets/activity-light-mobile-9db02a61b670.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-9758dee78f2a.svg" />
+  <img src="assets/activity-light-5df16dc1b8e5.svg" alt="GitHub activity: annual totals and six monthly columns stacked by commits, opened PRs and reviewed PRs. Current month is in progress. Expand Activity details below for all numbers." width="100%" />
 </picture>
 
 <details>
@@ -78,7 +78,7 @@ Alongside building apps, I enjoy competitive programming and exploring data stru
 
 </details>
 
-<sub>2027 · Public repositories · Updated 1 Jan, 09:45 UTC · [About these counts](docs/activity.md) · [Data](data/activity.json)</sub>
+<sub>2027 · Public repositories · Updated 2 Jan, 09:07 UTC · [About these counts](docs/activity.md) · [Data](data/activity.json)</sub>
 <!-- activity:end -->
 
 [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ALightning1507+is%3Apublic) · [Reviews](https://github.com/pulls?q=is%3Apr+reviewed-by%3ALightning1507+-author%3ALightning1507+is%3Apublic) · [Repositories](https://github.com/Lightning1507?tab=repositories)
